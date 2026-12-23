@@ -4,7 +4,7 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "zerp"
 name = "AmbientLightingRando"
-versionNumber = "1.0.0"
+versionNumber = "0.0.1"
 description = "Randomly changes the lighting of a room. Can choose between per room or per region."
 websiteUrl = "https://github.com/adi1998/H2-AmbientLightingRando"
 containsNsfwContent = false
