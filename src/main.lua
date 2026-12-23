@@ -33,6 +33,12 @@ chalk = mods["SGG_Modding-Chalk"]
 ---@module 'SGG_Modding-ReLoad'
 reload = mods['SGG_Modding-ReLoad']
 
+local isMicrosoftStore = rom.paths.GameInstall() ~= rom.paths.Ship()
+
+if isMicrosoftStore then
+    return
+end
+
 function dump(o, depth)
     depth = depth or 0
     if type(o) == 'table' then
